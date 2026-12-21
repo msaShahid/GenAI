@@ -3,7 +3,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone git@github-msashahid:msaShahid/GenAIApplication.git
+git clone git@github-msashahid:msaShahid/GenAI.git
 cd GenAIApplication
 ```
 
